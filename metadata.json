@@ -1,0 +1,6 @@
+{
+  "name": "Biochemistry Mock Exam 1",
+  "description": "Comprehensive university-level Biochemistry final mock examination with 60 MCQs across 4 sections, an interactive answer sheet, and post-submission grading and explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
